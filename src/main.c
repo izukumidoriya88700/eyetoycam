@@ -1,9 +1,8 @@
-#include <debug.h>
-#include <kernel.h>
+#include <stdio.h>
 
 int main(int argc, char *argv[]) {
     (void)argc;
     (void)argv;
-    dprintf("eyetoycam\n");
+    printf("eyetoycam\n");
     return 0;
 }
